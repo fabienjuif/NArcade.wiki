@@ -1,5 +1,6 @@
 Welcome to the NArcade wiki!
 
+```
 /**
  * Message manager can handle message of coins, by players.
  * It also handle tutorial messages.
@@ -87,4 +88,4 @@ class MessagesManager {
     this.slackName = slackName;
   }
 }
-
+```
